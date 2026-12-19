@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0c24" />
+      <stop offset="50%" stop-color="#050612" />
+      <stop offset="100%" stop-color="#020308" />
+    </linearGradient>
+
+    <!-- Border Glow Gradient -->
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.8" />
+      <stop offset="40%" stop-color="#818cf8" stop-opacity="0.4" />
+      <stop offset="70%" stop-color="#c084fc" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0.2" />
+    </linearGradient>
+
+    <!-- Nebula Glows -->
+    <radialGradient id="nebulaCyan" cx="25%" cy="30%" r="60%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.4" />
+      <stop offset="50%" stop-color="#0284c7" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="nebulaPurple" cx="80%" cy="75%" r="55%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#6366f1" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#4338ca" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Planet Gradient -->
+    <linearGradient id="planetGrad" x1="15%" y1="15%" x2="90%" y2="90%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="25%" stop-color="#6366f1" />
+      <stop offset="65%" stop-color="#4f46e5" />
+      <stop offset="100%" stop-color="#1e1b4b" />
+    </linearGradient>
+
+    <!-- Orbital Ring Gradients -->
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.95" />
+      <stop offset="35%" stop-color="#818cf8" stop-opacity="0.8" />
+      <stop offset="70%" stop-color="#c084fc" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.4" />
+    </linearGradient>
+
+    <linearGradient id="ringInnerGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.2" />
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#e0e7ff" stop-opacity="0.8" />
+    </linearGradient>
+
+    <!-- Symbol Gold / Hologram Gradient -->
+    <linearGradient id="capGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="30%" stop-color="#e0e7ff" />
+      <stop offset="70%" stop-color="#c7d2fe" />
+      <stop offset="100%" stop-color="#a5b4fc" />
+    </linearGradient>
+
+    <linearGradient id="checkGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34d399" />
+      <stop offset="50%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+
+    <!-- Drop Shadows & Glow Filters -->
+    <filter id="coreGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="16" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+
+    <filter id="neonGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="24" stdDeviation="28" flood-color="#000000" flood-opacity="0.75" />
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#4f46e5" flood-opacity="0.3" />
+    </filter>
+  </defs>
+
+  <!-- Squircle Base with Shadow -->
+  <g filter="url(#cardShadow)">
+    <rect x="24" y="24" width="464" height="464" rx="108" ry="108" fill="url(#bgGrad)" />
+  </g>
+
+  <!-- Clip Path to squircle content -->
+  <clipPath id="squircleClip">
+    <rect x="24" y="24" width="464" height="464" rx="108" ry="108" />
+  </clipPath>
+
+  <g clip-path="url(#squircleClip)">
+    <!-- Nebulae -->
+    <rect x="24" y="24" width="464" height="464" fill="url(#nebulaCyan)" />
+    <rect x="24" y="24" width="464" height="464" fill="url(#nebulaPurple)" />
+
+    <!-- Subtle Starfield -->
+    <g opacity="0.6">
+      <circle cx="110" cy="120" r="1.8" fill="#ffffff" opacity="0.8" />
+      <circle cx="390" cy="110" r="2.2" fill="#c7d2fe" opacity="0.9" />
+      <circle cx="360" cy="400" r="1.5" fill="#ffffff" opacity="0.7" />
+      <circle cx="120" cy="380" r="2.0" fill="#67e8f9" opacity="0.75" />
+      <circle cx="210" cy="90" r="1.2" fill="#ffffff" opacity="0.5" />
+      <circle cx="430" cy="240" r="1.4" fill="#a78bfa" opacity="0.6" />
+      <circle cx="95" cy="230" r="1.6" fill="#38bdf8" opacity="0.6" />
+    </g>
+
+    <!-- Star Twinkles (4-Point Diamond Sparkles) -->
+    <!-- Top-Right Sparkle -->
+    <path d="M 390 140 Q 390 155 375 155 Q 390 155 390 170 Q 390 155 405 155 Q 390 155 390 140 Z" fill="#67e8f9" opacity="0.8" />
+    <!-- Bottom-Left Small Sparkle -->
+    <path d="M 125 330 Q 125 340 115 340 Q 125 340 125 350 Q 125 340 135 340 Q 125 340 125 330 Z" fill="#c084fc" opacity="0.7" />
+
+    <!-- BACK SECTION OF ORBITAL RING (behind the planet) -->
+    <g transform="rotate(-26, 256, 260)">
+      <ellipse cx="256" cy="260" rx="192" ry="52" fill="none" stroke="url(#ringGrad)" stroke-width="14" opacity="0.45" stroke-dasharray="0 650 400 0" />
+      <ellipse cx="256" cy="260" rx="208" ry="58" fill="none" stroke="url(#ringGrad)" stroke-width="2.5" opacity="0.3" stroke-dasharray="0 700 450 0" />
+    </g>
+
+    <!-- Central Celestial Core / Planet -->
+    <g filter="url(#coreGlow)">
+      <!-- Outer Planet Ambient Aura -->
+      <circle cx="256" cy="256" r="126" fill="#4338ca" opacity="0.3" />
+      <!-- Main Planet Body -->
+      <circle cx="256" cy="256" r="118" fill="url(#planetGrad)" />
+      <!-- Inner Specular Sphere Highlight -->
+      <radialGradient id="sphereHighlight" cx="35%" cy="30%" r="50%">
+        <stop offset="0%" stop-color="#ffffff" stop-opacity="0.35" />
+        <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.1" />
+        <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+      </radialGradient>
+      <circle cx="256" cy="256" r="118" fill="url(#sphereHighlight)" />
+    </g>
+
+    <!-- FRONT SECTION OF ORBITAL RING (in front of planet) -->
+    <g transform="rotate(-26, 256, 260)" filter="url(#neonGlow)">
+      <!-- Thick Vibrant Ring Section -->
+      <path d="M 64 260 A 192 52 0 0 0 448 260" fill="none" stroke="url(#ringGrad)" stroke-width="15" stroke-linecap="round" />
+      <!-- Inner Thin Bright Line -->
+      <path d="M 76 260 A 180 47 0 0 0 436 260" fill="none" stroke="#ffffff" stroke-width="2.5" opacity="0.85" stroke-linecap="round" />
+      <!-- Secondary Concentric Halo Ring -->
+      <path d="M 48 260 A 208 58 0 0 0 464 260" fill="none" stroke="url(#ringGrad)" stroke-width="3" opacity="0.6" stroke-linecap="round" />
+    </g>
+
+    <!-- EMBLEM / ICONOGRAPHY: Futuristic Graduation Cap + Attendance Checkmark -->
+    <g transform="translate(256, 238)">
+      <!-- Graduation Cap Diamond / Mortarboard -->
+      <g filter="url(#neonGlow)">
+        <!-- Cap Top Diamond -->
+        <polygon points="0,-68 84,-34 0,0 -84,-34" fill="url(#capGrad)" />
+        <polygon points="0,-68 84,-34 0,0 -84,-34" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.9" />
+
+        <!-- Cap Skullcap Underneath -->
+        <path d="M -44,-16 C -44,20 44,20 44,-16" fill="#1e1b4b" opacity="0.95" />
+        <path d="M -44,-16 C -44,20 44,20 44,-16" fill="none" stroke="url(#capGrad)" stroke-width="3" />
+
+        <!-- Cap Tassel & Golden Charm -->
+        <path d="M 0,-34 C 45,-30 65,-10 68,14" fill="none" stroke="#38bdf8" stroke-width="3.5" stroke-linecap="round" />
+        <circle cx="68" cy="18" r="4.5" fill="#22d3ee" />
+        <path d="M 68,18 L 68,36" stroke="#22d3ee" stroke-width="2.5" stroke-linecap="round" />
+      </g>
+
+      <!-- Radiant Attendance Checkmark Badge (Centered lower over planet) -->
+      <g transform="translate(0, 42)">
+        <!-- Checkmark Badge Disc -->
+        <circle cx="0" cy="0" r="34" fill="#030712" opacity="0.85" />
+        <circle cx="0" cy="0" r="34" fill="none" stroke="url(#checkGrad)" stroke-width="3" />
+        
+        <!-- Glowing Green / Emerald Checkmark -->
+        <path d="M -15,1 L -4,12 L 17,-9" fill="none" stroke="url(#checkGrad)" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#neonGlow)" />
+        <path d="M -15,1 L -4,12 L 17,-9" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" />
+      </g>
+    </g>
+
+    <!-- Top Gloss Glass Reflection Arc -->
+    <path d="M 50 60 Q 256 120 462 60 A 108 108 0 0 0 376 26 L 136 26 A 108 108 0 0 0 50 60 Z" fill="url(#capGrad)" opacity="0.06" />
+
+    <!-- Sleek Rounded Squircle Border Stroke -->
+    <rect x="25" y="25" width="462" height="462" rx="106" ry="106" fill="none" stroke="url(#borderGrad)" stroke-width="3" />
+  </g>
+</svg>

@@ -1,0 +1,84 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="60%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="bellGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="30%" stop-color="#eab308"/>
+      <stop offset="70%" stop-color="#ca8a04"/>
+      <stop offset="100%" stop-color="#854d0e"/>
+    </linearGradient>
+    <linearGradient id="blueCrest" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#bg3)"/>
+
+  <!-- University Circular Emblem Outer Rings -->
+  <circle cx="400" cy="380" r="320" fill="none" stroke="url(#bellGold)" stroke-width="6"/>
+  <circle cx="400" cy="380" r="300" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+  <circle cx="400" cy="380" r="230" fill="#020617" stroke="url(#bellGold)" stroke-width="3" stroke-dasharray="6 4"/>
+
+  <!-- Circular Text Arc Placeholder Effect -->
+  <g fill="url(#bellGold)" font-family="'Segoe UI', sans-serif" font-weight="900" font-size="19" letter-spacing="5">
+    <text x="400" y="125" text-anchor="middle">&bull; OFFICIAL COLLEGE ROLL CALL &bull;</text>
+  </g>
+
+  <!-- Central Bell & Register Shield -->
+  <g transform="translate(400, 360)">
+    <!-- Laurel Wreath Leaves (Left) -->
+    <g fill="url(#bellGold)" opacity="0.85">
+      <path d="M -150 -60 Q -180 -100 -160 -120 Q -140 -90 -150 -60 Z"/>
+      <path d="M -170 0 Q -210 -20 -190 -50 Q -160 -20 -170 0 Z"/>
+      <path d="M -170 60 Q -200 60 -190 20 Q -150 40 -170 60 Z"/>
+      <path d="M -150 120 Q -170 140 -160 90 Q -130 100 -150 120 Z"/>
+      <!-- Right -->
+      <path d="M 150 -60 Q 180 -100 160 -120 Q 140 -90 150 -60 Z"/>
+      <path d="M 170 0 Q 210 -20 190 -50 Q 160 -20 170 0 Z"/>
+      <path d="M 170 60 Q 200 60 190 20 Q 150 40 170 60 Z"/>
+      <path d="M 150 120 Q 170 140 160 90 Q 130 100 150 120 Z"/>
+    </g>
+
+    <!-- Open Roster Book / Ledger -->
+    <path d="M -120 70 Q -60 50 0 65 Q 60 50 120 70 L 110 130 Q 60 110 0 125 Q -60 110 -110 130 Z" fill="#ffffff" stroke="#cbd5e1" stroke-width="3"/>
+    <!-- Book lines and checks -->
+    <line x1="-90" y1="85" x2="-20" y2="85" stroke="#334155" stroke-width="3"/>
+    <line x1="-90" y1="102" x2="-35" y2="102" stroke="#334155" stroke-width="3"/>
+    <path d="M -15 80 L -8 88 L 0 74" fill="none" stroke="#10b981" stroke-width="3" stroke-linecap="round"/>
+    
+    <line x1="20" y1="85" x2="90" y2="85" stroke="#334155" stroke-width="3"/>
+    <line x1="20" y1="102" x2="75" y2="102" stroke="#334155" stroke-width="3"/>
+    <path d="M 95 80 L 102 88 L 110 74" fill="none" stroke="#10b981" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Roll Call Bell (Golden Brass Bell) -->
+    <!-- Bell handle -->
+    <rect x="-8" y="-140" width="16" height="50" rx="8" fill="url(#bellGold)" stroke="#78350f" stroke-width="1.5"/>
+    <circle cx="0" cy="-145" r="16" fill="url(#bellGold)" stroke="#78350f" stroke-width="2"/>
+    <!-- Bell body -->
+    <path d="M -18 -90 C -18 -40 -65 -20 -75 25 L 75 25 C 65 -20 18 -40 18 -90 Z" fill="url(#bellGold)" stroke="#78350f" stroke-width="3"/>
+    <!-- Bell bottom lip -->
+    <ellipse cx="0" cy="25" rx="85" ry="16" fill="url(#bellGold)" stroke="#78350f" stroke-width="2.5"/>
+    <!-- Clapper / ringer -->
+    <circle cx="0" cy="42" r="14" fill="#ca8a04" stroke="#78350f" stroke-width="2"/>
+
+    <!-- Bell Soundwaves (Ring ring / calling out roll) -->
+    <path d="M -95 -20 Q -120 0 -95 20" fill="none" stroke="#fde047" stroke-width="4" stroke-linecap="round"/>
+    <path d="M -115 -35 Q -150 0 -115 35" fill="none" stroke="#facc15" stroke-width="3" stroke-linecap="round"/>
+    <path d="M 95 -20 Q 120 0 95 20" fill="none" stroke="#fde047" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 115 -35 Q 150 0 115 35" fill="none" stroke="#facc15" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- Banner Ribbon Across Bottom -->
+  <g transform="translate(400, 600)">
+    <path d="M -260 0 L -210 -25 L 210 -25 L 260 0 L 210 25 L -210 25 Z" fill="#b45309"/>
+    <path d="M -220 -20 L 220 -20 L 200 20 L -200 20 Z" fill="url(#bellGold)" stroke="#78350f" stroke-width="2"/>
+    <text x="0" y="8" font-family="'Segoe UI', Roboto, sans-serif" font-weight="900" font-size="24" fill="#451a03" text-anchor="middle" letter-spacing="4">ROLL CALL MASTER</text>
+  </g>
+
+  <text x="400" y="730" font-family="'Segoe UI', sans-serif" font-weight="700" font-size="16" fill="#94a3b8" text-anchor="middle" letter-spacing="3">VERIFIED STUDENT ATTENDANCE REGISTER</text>
+</svg>

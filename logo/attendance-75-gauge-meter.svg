@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="gm_bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060c18" />
+      <stop offset="50%" stop-color="#0a1224" />
+      <stop offset="100%" stop-color="#04070f" />
+    </linearGradient>
+
+    <!-- Gauge Track Gradient -->
+    <linearGradient id="gm_arc" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ef4444" />
+      <stop offset="45%" stop-color="#f59e0b" />
+      <stop offset="70%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+
+    <!-- Border Glow -->
+    <linearGradient id="gm_border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="50%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#ef4444" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .font-gauge { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-weight: 900; }
+    .font-bold { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-weight: 800; }
+    .font-sub { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-weight: 700; letter-spacing: 0.22em; }
+  </style>
+
+  <!-- Container -->
+  <rect x="6" y="6" width="1188" height="348" rx="36" fill="url(#gm_bg)" stroke="url(#gm_border)" stroke-width="2.5" />
+
+  <!-- ========================================================
+       LEFT: 75% ATTENDANCE GAUGE & SHORTAGE RADAR METER
+       ======================================================== -->
+  <g transform="translate(60, 45)">
+    <!-- Base Card for Gauge -->
+    <rect x="0" y="0" width="270" height="270" rx="32" fill="#0f172a" stroke="#334155" stroke-width="2" />
+
+    <!-- Circular Dial Gauge Track (Arc from 135 deg to 45 deg) -->
+    <!-- Background track -->
+    <path d="M 60,195 A 95,95 0 1,1 210,195" fill="none" stroke="#1e293b" stroke-width="18" stroke-linecap="round" />
+    
+    <!-- Colored Progress Gauge Track -->
+    <path d="M 60,195 A 95,95 0 1,1 200,165" fill="none" stroke="url(#gm_arc)" stroke-width="18" stroke-linecap="round" />
+
+    <!-- 75% Threshold Marker Line -->
+    <line x1="180" y1="95" x2="198" y2="82" stroke="#ffffff" stroke-width="4" stroke-linecap="round" />
+    <circle cx="198" cy="82" r="4" fill="#10b981" />
+
+    <!-- Needle Pivot & Needle Pointer -->
+    <circle cx="135" cy="155" r="14" fill="#0f172a" stroke="#38bdf8" stroke-width="4" />
+    <!-- Needle pointing to ~82% safe zone -->
+    <polygon points="131,155 139,155 178,102 172,100" fill="#38bdf8" />
+
+    <!-- Central Gauge Value: 75% / Current 82% -->
+    <text x="135" y="162" fill="#ffffff" font-size="28" class="font-gauge" text-anchor="middle">82%</text>
+    <text x="135" y="185" fill="#10b981" font-size="11" class="font-bold" text-anchor="middle">✓ ELIGIBLE</text>
+
+    <!-- Scale Zone Labels around the Gauge -->
+    <!-- Red Detained Zone -->
+    <text x="50" y="224" fill="#ef4444" font-size="9" class="font-bold">&lt;65% DETENTION</text>
+    <!-- Yellow Condonation Zone -->
+    <text x="135" y="70" fill="#f59e0b" font-size="9" class="font-bold" text-anchor="middle">65-74% MEDICAL</text>
+    <!-- Green Safe Zone -->
+    <text x="220" y="224" fill="#10b981" font-size="9" class="font-bold" text-anchor="end">≥75% SAFE</text>
+
+    <!-- Bottom Status Banner inside Gauge Box -->
+    <g transform="translate(20, 230)">
+      <rect x="0" y="0" width="230" height="28" rx="8" fill="#14532d" stroke="#22c55e" stroke-width="1" />
+      <text x="115" y="18" fill="#86efac" font-size="10.5" class="font-bold" text-anchor="middle">
+        🛡 3 SAFE BUNKS REMAINING
+      </text>
+    </g>
+  </g>
+
+  <!-- ========================================================
+       RIGHT: ATTENDANCE INTELLIGENCE WORDMARK & TOOLS
+       ======================================================== -->
+  <g transform="translate(375, 0)">
+    
+    <!-- Top System Indicator -->
+    <g transform="translate(0, 68)">
+      <rect x="0" y="0" width="320" height="28" rx="14" fill="#0f172a" stroke="#10b981" stroke-width="1.2" />
+      <circle cx="14" cy="14" r="4" fill="#10b981" />
+      <text x="26" y="18" fill="#10b981" font-size="11" class="font-bold">75% CRITERIA SHORTAGE RADAR</text>
+      <text x="228" y="18" fill="#facc15" font-size="11" class="font-bold">⚡ LIVE</text>
+    </g>
+
+    <!-- Main Title -->
+    <g transform="translate(0, 168)">
+      <text x="0" y="0" fill="#ffffff" font-size="72" class="font-gauge" letter-spacing="-0.03em">
+        SAFE BUNK
+      </text>
+      <text x="420" y="0" fill="#10b981" font-size="72" class="font-gauge" letter-spacing="-0.03em">
+        METER
+      </text>
+    </g>
+
+    <!-- Work Tagline -->
+    <g transform="translate(4, 212)">
+      <text x="0" y="0" fill="#38bdf8" font-size="14.5" class="font-sub">
+        ATTENDANCE SHORTAGE CALCULATOR &amp; CONSECUTIVE LECTURE RECOVERY
+      </text>
+    </g>
+
+    <!-- Feature Pills -->
+    <g transform="translate(0, 250)">
+      <g transform="translate(0, 0)">
+        <rect x="0" y="0" width="180" height="34" rx="17" fill="rgba(16,185,129,0.15)" stroke="#10b981" stroke-width="1.2" />
+        <text x="18" y="21" fill="#10b981" font-size="11" class="font-bold">🎯 CALCULATE BUNKS</text>
+      </g>
+      <g transform="translate(192, 0)">
+        <rect x="0" y="0" width="220" height="34" rx="17" fill="rgba(245,158,11,0.15)" stroke="#f59e0b" stroke-width="1.2" />
+        <text x="18" y="21" fill="#fbbf24" font-size="11" class="font-bold">📊 WHAT-IF SIMULATION</text>
+      </g>
+      <g transform="translate(424, 0)">
+        <rect x="0" y="0" width="220" height="34" rx="17" fill="rgba(239,68,68,0.15)" stroke="#ef4444" stroke-width="1.2" />
+        <text x="18" y="21" fill="#f87171" font-size="11" class="font-bold">🚨 DETENTION PREVENTION</text>
+      </g>
+    </g>
+
+  </g>
+
+</svg>

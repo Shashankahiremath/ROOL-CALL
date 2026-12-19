@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="ms_bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080e1a" />
+      <stop offset="50%" stop-color="#0b1324" />
+      <stop offset="100%" stop-color="#070b14" />
+    </linearGradient>
+
+    <!-- Modern Crisp Border -->
+    <linearGradient id="ms_border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.8" />
+      <stop offset="50%" stop-color="#6366f1" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.7" />
+    </linearGradient>
+
+    <!-- Wordmark Gradients -->
+    <linearGradient id="ms_astro" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#e2e8f0" />
+    </linearGradient>
+
+    <linearGradient id="ms_roll" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#10b981" />
+    </linearGradient>
+
+    <!-- Emblem Gradients -->
+    <linearGradient id="ms_hexGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+
+    <linearGradient id="ms_coreGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="50%" stop-color="#4f46e5" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .font-heavy { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-weight: 900; }
+    .font-sub { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-weight: 700; letter-spacing: 0.3em; }
+    .font-tag { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-weight: 800; letter-spacing: 0.08em; }
+  </style>
+
+  <!-- Card Body -->
+  <rect x="6" y="6" width="1188" height="348" rx="36" fill="url(#ms_bg)" stroke="url(#ms_border)" stroke-width="2.5" />
+
+  <!-- Ambient Light Backdrops -->
+  <circle cx="210" cy="180" r="160" fill="#3b82f6" opacity="0.12" />
+  <circle cx="950" cy="180" r="180" fill="#10b981" opacity="0.08" />
+
+  <!-- LEFT EMBLEM: Modern Tech Hexagon Cube -->
+  <g transform="translate(80, 55)">
+    <!-- Outer Octagon/Rounded Base -->
+    <rect x="0" y="0" width="250" height="250" rx="55" fill="url(#ms_hexGrad)" stroke="url(#ms_border)" stroke-width="2.5" />
+
+    <!-- Isometric Tech Cube Matrix -->
+    <g transform="translate(125, 125)">
+      <!-- Central Orbital Disc -->
+      <ellipse cx="0" cy="0" rx="90" ry="32" fill="none" stroke="url(#ms_roll)" stroke-width="5" transform="rotate(-30)" />
+      
+      <!-- Core Spherical Node -->
+      <circle cx="0" cy="0" r="50" fill="url(#ms_coreGrad)" stroke="#38bdf8" stroke-width="2.5" />
+
+      <!-- Minimal Cap Glyph -->
+      <polygon points="0,-18 28,-4 0,10 -28,-4" fill="#ffffff" />
+      <path d="M -16,0 C -16,14 16,14 16,0" fill="#e2e8f0" />
+      <path d="M 12,-2 Q 22,6 21,20" fill="none" stroke="#facc15" stroke-width="2.5" />
+      <circle cx="21" cy="21" r="3" fill="#facc15" />
+
+      <!-- Verification Emerald Ping -->
+      <circle cx="0" cy="52" r="15" fill="#10b981" stroke="#ffffff" stroke-width="2" />
+      <path d="M -5,52 L -2,55 L 6,47" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+
+      <!-- 3D Overlapping Ring Edge -->
+      <path d="M -78,28 A 90 32 0 0 0 78,-28" fill="none" stroke="#38bdf8" stroke-width="5.5" stroke-linecap="round" transform="rotate(-30)" />
+    </g>
+  </g>
+
+  <!-- RIGHT: Wordmark & Tagline -->
+  <g transform="translate(390, 0)">
+    
+    <!-- Top Studio Pill -->
+    <g transform="translate(0, 75)">
+      <rect x="0" y="0" width="230" height="28" rx="14" fill="#0f172a" stroke="#334155" stroke-width="1.2" />
+      <circle cx="14" cy="14" r="4" fill="#10b981" />
+      <text x="26" y="18" fill="#38bdf8" font-size="11" class="font-tag">MODERN STUDIO EDITION</text>
+      <text x="195" y="18" fill="#10b981" font-size="11" class="font-tag">⚡ PRO</text>
+    </g>
+
+    <!-- Main Title: AstroRoll Studio -->
+    <g transform="translate(0, 182)">
+      <text x="0" y="0" fill="url(#ms_astro)" font-size="92" class="font-heavy" letter-spacing="-0.03em">Astro</text>
+      <text x="256" y="0" fill="url(#ms_roll)" font-size="92" class="font-heavy" letter-spacing="-0.03em">Roll</text>
+      <text x="475" y="-12" fill="#38bdf8" font-size="34" class="font-heavy" letter-spacing="0.05em">STUDIO</text>
+    </g>
+
+    <!-- Subtitle Line -->
+    <g transform="translate(4, 224)">
+      <text x="0" y="0" fill="#94a3b8" font-size="15" class="font-sub">
+        NEXT-GEN ATTENDANCE SHORTAGE &amp; BUNK ENGINE
+      </text>
+    </g>
+
+    <!-- Pills -->
+    <g transform="translate(0, 260)">
+      <g transform="translate(0, 0)">
+        <rect x="0" y="0" width="160" height="32" rx="16" fill="rgba(56,189,248,0.12)" stroke="rgba(56,189,248,0.4)" stroke-width="1.2" />
+        <circle cx="16" cy="16" r="3.5" fill="#38bdf8" />
+        <text x="28" y="20.5" fill="#bae6fd" font-size="11" class="font-tag">75% MANDATE</text>
+      </g>
+      <g transform="translate(172, 0)">
+        <rect x="0" y="0" width="210" height="32" rx="16" fill="rgba(99,102,241,0.12)" stroke="rgba(99,102,241,0.4)" stroke-width="1.2" />
+        <circle cx="16" cy="16" r="3.5" fill="#6366f1" />
+        <text x="28" y="20.5" fill="#c7d2fe" font-size="11" class="font-tag">ROLL NO &amp; USN READY</text>
+      </g>
+      <g transform="translate(394, 0)">
+        <rect x="0" y="0" width="220" height="32" rx="16" fill="rgba(16,185,129,0.12)" stroke="rgba(16,185,129,0.4)" stroke-width="1.2" />
+        <circle cx="16" cy="16" r="3.5" fill="#10b981" />
+        <text x="28" y="20.5" fill="#a7f3d0" font-size="11" class="font-tag">1-CLICK ROLL CALL</text>
+      </g>
+    </g>
+
+  </g>
+
+</svg>

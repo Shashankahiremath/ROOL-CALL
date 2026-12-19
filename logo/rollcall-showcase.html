@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roll Call Logos & Pictures Collection</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #030712;
+      --card-bg: #0f172a;
+      --card-border: #1e293b;
+      --text: #f8fafc;
+      --text-muted: #94a3b8;
+      --primary: #10b981;
+      --primary-light: #34d399;
+      --accent: #38bdf8;
+      --danger: #ef4444;
+      --gold: #eab308;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Plus Jakarta Sans', -apple-system, sans-serif;
+      padding: 40px 20px;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 45px;
+    }
+
+    .badge-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(16, 185, 129, 0.12);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      color: var(--primary-light);
+      padding: 6px 16px;
+      border-radius: 9999px;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-size: clamp(32px, 4vw, 44px);
+      font-weight: 900;
+      letter-spacing: -0.5px;
+      margin-bottom: 12px;
+      background: linear-gradient(135deg, #ffffff 30%, #38bdf8 70%, #10b981 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    p.lead {
+      color: var(--text-muted);
+      font-size: 17px;
+      max-width: 650px;
+      margin: 0 auto;
+      line-height: 1.6;
+    }
+
+    .folder-indicator {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #1e293b;
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 14px;
+      color: var(--accent);
+      margin-top: 18px;
+      border: 1px solid #334155;
+    }
+
+    /* Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+      gap: 30px;
+      margin-top: 30px;
+    }
+
+    .banner-card {
+      grid-column: 1 / -1;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 20px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent);
+      box-shadow: 0 16px 36px -10px rgba(0, 0, 0, 0.6);
+    }
+
+    .img-preview {
+      background: #020617;
+      padding: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 280px;
+      border-bottom: 1px solid var(--card-border);
+      position: relative;
+    }
+
+    .img-preview img {
+      max-width: 100%;
+      height: auto;
+      max-height: 280px;
+      object-fit: contain;
+      border-radius: 12px;
+    }
+
+    .banner-card .img-preview img {
+      max-height: 380px;
+    }
+
+    .card-body {
+      padding: 24px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card-tag {
+      font-size: 11px;
+      font-weight: 800;
+      color: var(--primary-light);
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      margin-bottom: 8px;
+    }
+
+    .card-title {
+      font-size: 20px;
+      font-weight: 800;
+      color: #ffffff;
+      margin-bottom: 8px;
+    }
+
+    .card-desc {
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.5;
+      margin-bottom: 20px;
+      flex: 1;
+    }
+
+    .btn-group {
+      display: flex;
+      gap: 12px;
+    }
+
+    .btn {
+      flex: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: all 0.2s ease;
+      cursor: pointer;
+    }
+
+    .btn-png {
+      background: var(--primary);
+      color: #020617;
+    }
+
+    .btn-png:hover {
+      background: var(--primary-light);
+    }
+
+    .btn-svg {
+      background: #1e293b;
+      color: #38bdf8;
+      border: 1px solid #334155;
+    }
+
+    .btn-svg:hover {
+      background: #334155;
+      color: #ffffff;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 60px;
+      padding-top: 30px;
+      border-top: 1px solid #1e293b;
+      color: var(--text-muted);
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <div class="badge-pill">✓ Student Attendance &amp; USN System</div>
+      <h1>Roll Call Logos &amp; Pictures</h1>
+      <p class="lead">
+        Handcrafted logo collection designed strictly around the real work of taking student roll call, marking USN attendance (✓ Present / ✗ Absent), and 75% verification.
+      </p>
+      <div class="folder-indicator">
+        📁 Stored in folder: <strong>D:\app\logs\</strong> &amp; <strong>D:\app\logo\</strong>
+      </div>
+    </header>
+
+    <div class="grid">
+
+      <!-- 1. Master Brand Banner -->
+      <div class="card banner-card">
+        <div class="img-preview">
+          <img src="rollcall-brand-banner.png" alt="Roll Call Official Brand Banner">
+        </div>
+        <div class="card-body">
+          <span class="card-tag">Wide Brand Banner (1200 × 450)</span>
+          <h2 class="card-title">Roll Call Master Brand Banner</h2>
+          <p class="card-desc">
+            Complete horizontal header brand identity with the roll call register badge, 1-tap USN roster pill tags, and 75% attendance detention radar.
+          </p>
+          <div class="btn-group">
+            <a href="rollcall-brand-banner.png" download class="btn btn-png">⬇ Download PNG (High Res)</a>
+            <a href="rollcall-brand-banner.svg" download class="btn btn-svg">⬇ Scalable Vector (SVG)</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2. Roll Call Register Ledger -->
+      <div class="card">
+        <div class="img-preview">
+          <img src="rollcall-register-ledger.png" alt="Roll Call Register Ledger">
+        </div>
+        <div class="card-body">
+          <span class="card-tag">Official Clipboard Ledger (800 × 800)</span>
+          <h2 class="card-title">Roll Call Register Ledger</h2>
+          <p class="card-desc">
+            Classic attendance register notebook with student roll numbers, USNs, live green ✓ Present &amp; red ✗ Absent status, and golden stylus pen.
+          </p>
+          <div class="btn-group">
+            <a href="rollcall-register-ledger.png" download class="btn btn-png">⬇ Download PNG</a>
+            <a href="rollcall-register-ledger.svg" download class="btn btn-svg">⬇ SVG Vector</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3. 1-Tap Quick Call -->
+      <div class="card">
+        <div class="img-preview">
+          <img src="rollcall-quick-tap.png" alt="1-Tap Quick Roll Call">
+        </div>
+        <div class="card-body">
+          <span class="card-tag">Fast Teacher UI (800 × 800)</span>
+          <h2 class="card-title">1-Tap Quick Roll Call Badge</h2>
+          <p class="card-desc">
+            Modern mobile/tablet UI showing active student roll calling with big one-tap Present (P) and Absent (A) buttons and real-time live counters.
+          </p>
+          <div class="btn-group">
+            <a href="rollcall-quick-tap.png" download class="btn btn-png">⬇ Download PNG</a>
+            <a href="rollcall-quick-tap.svg" download class="btn btn-svg">⬇ SVG Vector</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4. Podium Brass Bell Crest -->
+      <div class="card">
+        <div class="img-preview">
+          <img src="rollcall-podium-bell.png" alt="Roll Call Podium Bell Crest">
+        </div>
+        <div class="card-body">
+          <span class="card-tag">Academic Crest &amp; Bell (800 × 800)</span>
+          <h2 class="card-title">Roll Call Bell Crest</h2>
+          <p class="card-desc">
+            University lecture-hall emblem featuring the golden brass roll call bell ringing out, attendance roster ledger, and gold ribbon banner.
+          </p>
+          <div class="btn-group">
+            <a href="rollcall-podium-bell.png" download class="btn btn-png">⬇ Download PNG</a>
+            <a href="rollcall-podium-bell.svg" download class="btn btn-svg">⬇ SVG Vector</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5. Checklist Shield App Icon -->
+      <div class="card">
+        <div class="img-preview">
+          <img src="rollcall-checklist-shield.png" alt="Roll Call Checklist Shield">
+        </div>
+        <div class="card-body">
+          <span class="card-tag">Square App Icon (800 × 800)</span>
+          <h2 class="card-title">Roll Call Checklist Shield</h2>
+          <p class="card-desc">
+            Deep slate squircle app icon with a verified roll call checklist pad, glowing tickmarks, and the circular 75%+ Safe Bunk seal.
+          </p>
+          <div class="btn-group">
+            <a href="rollcall-checklist-shield.png" download class="btn btn-png">⬇ Download PNG</a>
+            <a href="rollcall-checklist-shield.svg" download class="btn btn-svg">⬇ SVG Vector</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <footer>
+      <p>All Roll Call pictures generated &amp; saved in <strong>D:\app\logs\</strong> and synced with <strong>D:\app\logo\</strong></p>
+    </footer>
+  </div>
+
+</body>
+</html>

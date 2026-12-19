@@ -1,0 +1,93 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bannerBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#030712"/>
+    </linearGradient>
+    <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <linearGradient id="btnP" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="450" fill="url(#bannerBg)"/>
+  <rect x="15" y="15" width="1170" height="420" rx="30" fill="none" stroke="#1e293b" stroke-width="2.5"/>
+
+  <!-- Left Icon Emblem: Roll Call Clipboard with Bell -->
+  <g transform="translate(80, 55)">
+    <!-- Board -->
+    <rect x="0" y="20" width="240" height="300" rx="22" fill="#1e293b" stroke="#475569" stroke-width="3"/>
+    <rect x="15" y="40" width="210" height="260" rx="14" fill="#ffffff"/>
+    
+    <!-- Clamp -->
+    <rect x="75" y="8" width="90" height="26" rx="8" fill="#0f172a" stroke="#64748b" stroke-width="2"/>
+    <circle cx="120" cy="20" r="5" fill="#38bdf8"/>
+
+    <!-- Paper Header -->
+    <rect x="15" y="40" width="210" height="35" fill="#0284c7"/>
+    <text x="120" y="63" font-family="'Segoe UI', sans-serif" font-weight="900" font-size="13" fill="#ffffff" text-anchor="middle" letter-spacing="1">ROLL CALL REGISTER</text>
+
+    <!-- Checklist rows -->
+    <!-- Row 1 -->
+    <circle cx="38" cy="100" r="10" fill="#10b981"/>
+    <path d="M 33 100 L 37 104 L 44 96" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="58" y="104" font-family="'Segoe UI', sans-serif" font-weight="700" font-size="12" fill="#0f172a">01. USN 001 - Present</text>
+
+    <!-- Row 2 -->
+    <circle cx="38" cy="135" r="10" fill="#10b981"/>
+    <path d="M 33 135 L 37 139 L 44 131" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="58" y="139" font-family="'Segoe UI', sans-serif" font-weight="700" font-size="12" fill="#0f172a">02. USN 002 - Present</text>
+
+    <!-- Row 3 -->
+    <circle cx="38" cy="170" r="10" fill="#ef4444"/>
+    <path d="M 34 166 L 42 174 M 42 166 L 34 174" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="58" y="174" font-family="'Segoe UI', sans-serif" font-weight="700" font-size="12" fill="#dc2626">03. USN 003 - Absent</text>
+
+    <!-- Row 4 -->
+    <circle cx="38" cy="205" r="10" fill="#10b981"/>
+    <path d="M 33 205 L 37 209 L 44 201" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="58" y="209" font-family="'Segoe UI', sans-serif" font-weight="700" font-size="12" fill="#0f172a">04. USN 004 - Present</text>
+
+    <!-- Bottom verification tag -->
+    <rect x="25" y="238" width="190" height="42" rx="10" fill="#0f172a"/>
+    <text x="120" y="264" font-family="'Segoe UI', sans-serif" font-weight="800" font-size="12" fill="#34d399" text-anchor="middle">CLASS ATTENDANCE: 75%+</text>
+  </g>
+
+  <!-- Right Side: Big Typography & Taglines -->
+  <g transform="translate(380, 80)">
+    <!-- Pill Header -->
+    <rect x="0" y="0" width="220" height="34" rx="17" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+    <circle cx="18" cy="17" r="6" fill="#10b981"/>
+    <text x="35" y="22" font-family="'Segoe UI', sans-serif" font-weight="800" font-size="12" fill="#38bdf8" letter-spacing="1">STUDENT ROLL CALL</text>
+
+    <!-- Main Title -->
+    <text x="0" y="110" font-family="'Segoe UI', Roboto, sans-serif" font-weight="900" font-size="68" fill="#ffffff" letter-spacing="3">ROLL <tspan fill="url(#logoGrad)">CALL</tspan></text>
+    
+    <!-- Subtitle -->
+    <text x="0" y="155" font-family="'Segoe UI', Roboto, sans-serif" font-weight="700" font-size="22" fill="#94a3b8">Smart Student USN Register &amp; Attendance Radar</text>
+
+    <!-- Feature Badges -->
+    <g transform="translate(0, 185)">
+      <!-- Badge 1 -->
+      <rect x="0" y="0" width="200" height="42" rx="10" fill="#064e3b" stroke="#10b981" stroke-width="1.5"/>
+      <text x="100" y="26" font-family="'Segoe UI', sans-serif" font-weight="800" font-size="13" fill="#6ee7b7" text-anchor="middle">✓ 1-Tap Quick Roll Call</text>
+
+      <!-- Badge 2 -->
+      <rect x="215" y="0" width="220" height="42" rx="10" fill="#172554" stroke="#3b82f6" stroke-width="1.5"/>
+      <text x="325" y="26" font-family="'Segoe UI', sans-serif" font-weight="800" font-size="13" fill="#93c5fd" text-anchor="middle">📋 USN &amp; Name Roster</text>
+
+      <!-- Badge 3 -->
+      <rect x="450" y="0" width="210" height="42" rx="10" fill="#312e81" stroke="#818cf8" stroke-width="1.5"/>
+      <text x="555" y="26" font-family="'Segoe UI', sans-serif" font-weight="800" font-size="13" fill="#c7d2fe" text-anchor="middle">🎯 75% Detention Radar</text>
+    </g>
+
+    <!-- Quick action indicator -->
+    <text x="0" y="270" font-family="'Segoe UI', sans-serif" font-weight="600" font-size="14" fill="#64748b">Instant Absentee Tracking &bull; Safe Bunk Calculator &bull; Excel/CSV Export</text>
+  </g>
+</svg>

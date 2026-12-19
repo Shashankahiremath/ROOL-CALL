@@ -1,0 +1,74 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="100%" height="100%">
+  <defs>
+    <linearGradient id="shieldBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </linearGradient>
+    <linearGradient id="shieldBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="100%" stop-color="#eab308"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="800" fill="#030712"/>
+
+  <!-- Big App Squircle -->
+  <rect x="70" y="70" width="660" height="660" rx="140" fill="url(#shieldBg)" stroke="url(#shieldBorder)" stroke-width="6"/>
+
+  <!-- Checklist Paper / Pad -->
+  <g transform="translate(400, 340)">
+    <rect x="-180" y="-180" width="360" height="380" rx="20" fill="#ffffff" stroke="#cbd5e1" stroke-width="4"/>
+    
+    <!-- Pad Top Clamp -->
+    <rect x="-80" y="-205" width="160" height="40" rx="10" fill="#0f172a" stroke="#64748b" stroke-width="2"/>
+    <circle cx="0" cy="-185" r="10" fill="#e2e8f0"/>
+    <circle cx="0" cy="-185" r="5" fill="#0f172a"/>
+
+    <!-- Pad Title -->
+    <rect x="-180" y="-140" width="360" height="40" fill="#0284c7"/>
+    <text x="0" y="-115" font-family="'Segoe UI', Roboto, sans-serif" font-weight="900" font-size="16" fill="#ffffff" text-anchor="middle" letter-spacing="2">ROLL CALL CHECKLIST</text>
+
+    <!-- Checklist Item 1 -->
+    <circle cx="-135" cy="-60" r="15" fill="#10b981"/>
+    <path d="M -142 -60 L -138 -55 L -128 -65" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="-105" y="-55" font-family="'Segoe UI', sans-serif" font-weight="800" font-size="16" fill="#0f172a">Roll #01 : Present</text>
+    <line x1="-105" y1="-45" x2="140" y2="-45" stroke="#e2e8f0" stroke-width="2"/>
+
+    <!-- Checklist Item 2 -->
+    <circle cx="-135" cy="-10" r="15" fill="#10b981"/>
+    <path d="M -142 -10 L -138 -5 L -128 -15" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="-105" y="-5" font-family="'Segoe UI', sans-serif" font-weight="800" font-size="16" fill="#0f172a">Roll #02 : Present</text>
+    <line x1="-105" y1="5" x2="140" y2="5" stroke="#e2e8f0" stroke-width="2"/>
+
+    <!-- Checklist Item 3 -->
+    <circle cx="-135" cy="40" r="15" fill="#ef4444"/>
+    <path d="M -141 34 L -129 46 M -129 34 L -141 46" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <text x="-105" y="45" font-family="'Segoe UI', sans-serif" font-weight="800" font-size="16" fill="#dc2626">Roll #03 : Absent</text>
+    <line x1="-105" y1="55" x2="140" y2="55" stroke="#e2e8f0" stroke-width="2"/>
+
+    <!-- Checklist Item 4 -->
+    <circle cx="-135" cy="90" r="15" fill="#10b981"/>
+    <path d="M -142 90 L -138 95 L -128 85" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="-105" y="95" font-family="'Segoe UI', sans-serif" font-weight="800" font-size="16" fill="#0f172a">Roll #04 : Present</text>
+    <line x1="-105" y1="105" x2="140" y2="105" stroke="#e2e8f0" stroke-width="2"/>
+
+    <!-- Big Circular Gold Seal -->
+    <g transform="translate(110, 130)">
+      <circle cx="0" cy="0" r="48" fill="url(#gold)" stroke="#ca8a04" stroke-width="4"/>
+      <circle cx="0" cy="0" r="40" fill="none" stroke="#854d0e" stroke-width="1.5" stroke-dasharray="4 3"/>
+      <text x="0" y="-8" font-family="'Segoe UI', sans-serif" font-weight="900" font-size="16" fill="#78350f" text-anchor="middle">75%+</text>
+      <text x="0" y="10" font-family="'Segoe UI', sans-serif" font-weight="800" font-size="9" fill="#78350f" text-anchor="middle">SAFE BUNK</text>
+      <text x="0" y="24" font-family="'Segoe UI', sans-serif" font-weight="900" font-size="10" fill="#15803d" text-anchor="middle">ELIGIBLE ✓</text>
+    </g>
+  </g>
+
+  <!-- Big App Wordmark -->
+  <text x="400" y="620" font-family="'Segoe UI', Roboto, sans-serif" font-weight="900" font-size="44" fill="#ffffff" text-anchor="middle" letter-spacing="6">ROLL CALL</text>
+  <text x="400" y="655" font-family="'Segoe UI', sans-serif" font-weight="700" font-size="16" fill="#38bdf8" text-anchor="middle" letter-spacing="3">ATTENDANCE PRO</text>
+</svg>

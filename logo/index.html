@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AstroRoll - Official Attendance Work Logos & Assets</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background-color: #070a14;
+      color: #f8fafc;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      min-height: 100vh;
+      padding: 40px 20px;
+    }
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+    }
+    .header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 16px;
+      border-radius: 9999px;
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid rgba(16, 185, 129, 0.4);
+      color: #10b981;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: 36px;
+      font-weight: 900;
+      background: linear-gradient(135deg, #ffffff 0%, #a7f3d0 50%, #38bdf8 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 8px;
+    }
+    p.sub {
+      color: #94a3b8;
+      font-size: 15px;
+      max-width: 680px;
+      margin: 0 auto;
+    }
+    .section-title {
+      font-size: 20px;
+      font-weight: 900;
+      color: #f1f5f9;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 35px 0 20px 0;
+      padding-bottom: 8px;
+      border-bottom: 1px solid rgba(51, 65, 85, 0.5);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 30px;
+    }
+    @media (min-width: 900px) {
+      .grid-2 {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+    .card {
+      background: rgba(15, 23, 42, 0.75);
+      backdrop-filter: blur(24px);
+      border: 1px solid rgba(51, 65, 85, 0.7);
+      border-radius: 24px;
+      padding: 24px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .card:hover {
+      border-color: rgba(16, 185, 129, 0.6);
+      box-shadow: 0 18px 40px rgba(0,0,0,0.7), 0 0 25px -5px rgba(16, 185, 129, 0.2);
+      transform: translateY(-2px);
+    }
+    .card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+    .card-title {
+      font-size: 15px;
+      font-weight: 800;
+      color: #f1f5f9;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .file-pill {
+      font-family: monospace;
+      font-size: 11px;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: #0b0f19;
+      color: #10b981;
+      border: 1px solid rgba(16, 185, 129, 0.3);
+    }
+    .logo-preview-box {
+      width: 100%;
+      background: #05070f;
+      border-radius: 16px;
+      border: 1px solid rgba(255,255,255,0.06);
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px;
+    }
+    .logo-preview-box img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 12px;
+      display: block;
+    }
+    .actions {
+      display: flex;
+      gap: 10px;
+      margin-top: 16px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 9px 16px;
+      border-radius: 12px;
+      font-size: 12px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: all 0.2s;
+      cursor: pointer;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, #059669, #10b981, #06b6d4);
+      color: white;
+      border: none;
+      box-shadow: 0 4px 15px rgba(16, 185, 129, 0.35);
+    }
+    .btn-primary:hover {
+      box-shadow: 0 6px 20px rgba(16, 185, 129, 0.55);
+      transform: translateY(-1px);
+    }
+    .btn-secondary {
+      background: rgba(30, 41, 59, 0.8);
+      color: #e2e8f0;
+      border: 1px solid rgba(71, 85, 105, 0.6);
+    }
+    .btn-secondary:hover {
+      background: rgba(51, 65, 85, 0.8);
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    
+    <div class="header">
+      <div class="badge">📁 D:\app\logo — ATTENDANCE WORK ASSETS</div>
+      <h1>Attendance Work Pictures &amp; Logos</h1>
+      <p class="sub">Designed specifically around the <strong>REAL WORK OF THE APP</strong>: Daily Roll Call, Student Attendance Checklist (✓ / ✗), 75% Detention Shortage Radar, and Safe Bunk Intelligence.</p>
+    </div>
+
+    <!-- SECTION 1: WORK-BASED LOGOS (ATTENDANCE & ROLL CALL) -->
+    <div class="section-title">
+      <span>📋</span>
+      <span>Work-Based Attendance Pictures (Checklist, Gauge &amp; Roster)</span>
+    </div>
+
+    <div class="grid">
+      
+      <!-- 1. The Roll Call Register & Checklist Logo -->
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title">
+            <span>📋</span>
+            <span>1. Roll Call Register &amp; Student Checklist (Present / Absent)</span>
+          </div>
+          <span class="file-pill">attendance-rollcall-register.png / .svg</span>
+        </div>
+        <div class="logo-preview-box">
+          <img src="./attendance-rollcall-register.svg" alt="Roll Call Register Logo" />
+        </div>
+        <div class="actions">
+          <a href="./attendance-rollcall-register.png" download="attendance-rollcall-register.png" class="btn btn-primary">
+            ⬇ Download PNG Picture (1200×360)
+          </a>
+          <a href="./attendance-rollcall-register.svg" download="attendance-rollcall-register.svg" class="btn btn-secondary">
+            ⬇ Download Vector SVG
+          </a>
+        </div>
+      </div>
+
+      <!-- 2. The 75% Criteria & Safe Bunk Meter Gauge -->
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title">
+            <span>🎯</span>
+            <span>2. 75% Criteria Attendance Gauge &amp; Safe Bunk Meter</span>
+          </div>
+          <span class="file-pill">attendance-75-gauge-meter.png / .svg</span>
+        </div>
+        <div class="logo-preview-box">
+          <img src="./attendance-75-gauge-meter.svg" alt="75% Attendance Gauge Meter" />
+        </div>
+        <div class="actions">
+          <a href="./attendance-75-gauge-meter.png" download="attendance-75-gauge-meter.png" class="btn btn-primary">
+            ⬇ Download PNG Picture (1200×360)
+          </a>
+          <a href="./attendance-75-gauge-meter.svg" download="attendance-75-gauge-meter.svg" class="btn btn-secondary">
+            ⬇ Download Vector SVG
+          </a>
+        </div>
+      </div>
+
+      <!-- 3. Student & Teacher Split Workflow Dashboard -->
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title">
+            <span>👥</span>
+            <span>3. Teacher 1-Tap Roll Call &amp; Student Bunk Calculator</span>
+          </div>
+          <span class="file-pill">attendance-work-student-teacher.png / .svg</span>
+        </div>
+        <div class="logo-preview-box">
+          <img src="./attendance-work-student-teacher.svg" alt="Student Teacher Attendance Workflow" />
+        </div>
+        <div class="actions">
+          <a href="./attendance-work-student-teacher.png" download="attendance-work-student-teacher.png" class="btn btn-primary">
+            ⬇ Download PNG Picture (1200×360)
+          </a>
+          <a href="./attendance-work-student-teacher.svg" download="attendance-work-student-teacher.svg" class="btn btn-secondary">
+            ⬇ Download Vector SVG
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Square Work-Based Badges -->
+    <div class="grid grid-2" style="margin-top: 30px;">
+      
+      <!-- 4. Square Attendance Checklist & 75% Badge -->
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title">
+            <span>🛡</span>
+            <span>4. Square Attendance Checklist &amp; 75% Seal Badge</span>
+          </div>
+          <span class="file-pill">attendance-work-badge-icon.png / .svg</span>
+        </div>
+        <div class="logo-preview-box">
+          <img src="./attendance-work-badge-icon.svg" alt="Attendance Work Badge Icon" style="max-height: 380px;" />
+        </div>
+        <div class="actions">
+          <a href="./attendance-work-badge-icon.png" download="attendance-work-badge-icon.png" class="btn btn-primary">
+            ⬇ Download PNG Picture (600×600)
+          </a>
+          <a href="./attendance-work-badge-icon.svg" download="attendance-work-badge-icon.svg" class="btn btn-secondary">
+            ⬇ Download Vector SVG
+          </a>
+        </div>
+      </div>
+
+      <!-- 5. Academic University Attendance Seal -->
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title">
+            <span>🎓</span>
+            <span>5. College Attendance Crest &amp; Seal</span>
+          </div>
+          <span class="file-pill">logo-academic-crest.png / .svg</span>
+        </div>
+        <div class="logo-preview-box">
+          <img src="./logo-academic-crest.svg" alt="Academic College Crest" style="max-height: 380px;" />
+        </div>
+        <div class="actions">
+          <a href="./logo-academic-crest.png" download="logo-academic-crest.png" class="btn btn-primary">
+            ⬇ Download PNG Picture (600×600)
+          </a>
+          <a href="./logo-academic-crest.svg" download="logo-academic-crest.svg" class="btn btn-secondary">
+            ⬇ Download Vector SVG
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- SECTION 2: ADDITIONAL WORDMARK LOGOS -->
+    <div class="section-title">
+      <span>🎨</span>
+      <span>Brand Wordmark Editions</span>
+    </div>
+
+    <div class="grid grid-2">
+      
+      <!-- Modern Studio -->
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title">
+            <span>⚡</span>
+            <span>Modern Studio Wordmark</span>
+          </div>
+          <span class="file-pill">logo-modern-studio.png</span>
+        </div>
+        <div class="logo-preview-box">
+          <img src="./logo-modern-studio.svg" alt="Modern Studio Logo" />
+        </div>
+        <div class="actions">
+          <a href="./logo-modern-studio.png" download="logo-modern-studio.png" class="btn btn-primary">
+            ⬇ Download PNG
+          </a>
+        </div>
+      </div>
+
+      <!-- Cyber Neon -->
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title">
+            <span>🔮</span>
+            <span>Cyber Neon Edition</span>
+          </div>
+          <span class="file-pill">logo-cyber-neon.png</span>
+        </div>
+        <div class="logo-preview-box">
+          <img src="./logo-cyber-neon.svg" alt="Cyber Neon Logo" />
+        </div>
+        <div class="actions">
+          <a href="./logo-cyber-neon.png" download="logo-cyber-neon.png" class="btn btn-primary">
+            ⬇ Download PNG
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Bottom Navigation -->
+    <div style="margin-top: 40px; text-align: center;">
+      <a href="../AstroRoll.html" class="btn btn-secondary" style="font-size: 14px; padding: 12px 24px;">
+        🚀 Open AstroRoll Application
+      </a>
+      <a href="../AstroRoll-Modern-NewDesign.html" class="btn btn-secondary" style="font-size: 14px; padding: 12px 24px; margin-left: 10px;">
+        ⚡ Open Modern Studio Design
+      </a>
+    </div>
+
+  </div>
+</body>
+</html>
