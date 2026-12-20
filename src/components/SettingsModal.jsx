@@ -92,7 +92,7 @@ export default function SettingsModal({
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = `astroroll_backup_${new Date().toISOString().slice(0, 10)}.json`;
+    a.download = `roolcall_backup_${new Date().toISOString().slice(0, 10)}.json`;
     a.click();
     URL.revokeObjectURL(url);
   };

@@ -78,7 +78,7 @@ export default function Navbar({
               <div>
                 <div className="flex items-center gap-2">
                   <span className="font-extrabold text-lg text-white tracking-tight flex items-center gap-1.5">
-                    AstroRoll
+                    ROOL CALL
                     {isSupernova ? (
                       <span className="text-[10px] font-black px-1.5 py-0.5 rounded bg-pink-500 text-white border border-[#3b0764]">
                         PASTEL

@@ -59,8 +59,8 @@ export default function WelcomeHelloPopup({
 
         <p className="mt-2 text-xs sm:text-sm text-indigo-300">
           {greeting.isFirstTime
-            ? `Your profile is all set. Welcome to AstroRoll!`
-            : `Welcome back to AstroRoll!`}
+            ? `Your profile is all set. Welcome to ROOL CALL!`
+            : `Welcome back to ROOL CALL!`}
         </p>
 
         {greeting.subtitle && (

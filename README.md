@@ -12,21 +12,21 @@ You can switch between all four themes anytime with **1 click** from the startin
 ### 1. 🌌 Galaxy Edition
 - Deep space cosmic backdrop with live canvas starfield, nebula, and shooting meteors.
 - Cosmic glass cards with purple/cyan neon glow borders.
-- Dedicated file: **`AstroRoll-Galaxy-OldDesign.html`** (or in `designs/old-galaxy-design/`)
+- Dedicated file: **`ROOL-CALL-Galaxy-OldDesign.html`** (or in `designs/old-galaxy-design/`)
 
 ### 2. ⚡ Modern Studio Edition
 - Ultra-modern dark obsidian & slate tech dashboard aesthetic.
 - Subtle interactive ambient glowing orbs and modern geometric dot-matrix tech grid.
 - Crisp high-contrast frosted glass cards, refined pill badges, and emerald/blue status accents.
-- Dedicated file: **`AstroRoll-Modern-NewDesign.html`** (or in `designs/new-modern-design/`)
+- Dedicated file: **`ROOL-CALL-Modern-NewDesign.html`** (or in `designs/new-modern-design/`)
 
 ### 3. 💥 Cosmic Pop (Neo-Galaxy Brutal)
 - High-contrast Neo-Brutalist dark space styling with crisp cyan borders and purple hard shadows.
-- Dedicated file: **`AstroRoll-CosmicPop.html`**
+- Dedicated file: **`ROOL-CALL-CosmicPop.html`**
 
 ### 4. 🌸 Supernova Pastel (Pink Nebula Brutal)
 - Bright pastel pink-nebula surface styling with deep plum ink, cyber cyan buttons, and hard shadows.
-- Dedicated file: **`AstroRoll-SupernovaPastel.html`**
+- Dedicated file: **`ROOL-CALL-SupernovaPastel.html`**
 
 ---
 
@@ -56,9 +56,9 @@ To prevent unauthorized student tampering with attendance records and detention 
 ---
 
 ## 🚀 Running the App
-- **Master App (4-Theme Switcher)**: Double-click **`AstroRoll.html`** or **`index.html`**.
-- **Cosmic Pop Theme Directly**: Double-click **`AstroRoll-CosmicPop.html`**.
-- **Supernova Pastel Theme Directly**: Double-click **`AstroRoll-SupernovaPastel.html`**.
-- **Modern Studio Theme Directly**: Double-click **`AstroRoll-Modern-NewDesign.html`**.
-- **Galaxy Edition Directly**: Double-click **`AstroRoll-Galaxy-OldDesign.html`**.
-- **Live Server**: Double-click **`AstroRoll.bat`**, **`Launch App.bat`**, or **`start.bat`** in `D:\app` (`http://localhost:3000`).
+- **Master App (4-Theme Switcher)**: Double-click **`ROOL-CALL.html`** or **`index.html`**.
+- **Cosmic Pop Theme Directly**: Double-click **`ROOL-CALL-CosmicPop.html`**.
+- **Supernova Pastel Theme Directly**: Double-click **`ROOL-CALL-SupernovaPastel.html`**.
+- **Modern Studio Theme Directly**: Double-click **`ROOL-CALL-Modern-NewDesign.html`**.
+- **Galaxy Edition Directly**: Double-click **`ROOL-CALL-Galaxy-OldDesign.html`**.
+- **Live Server**: Double-click **`ROOL-CALL.bat`**, **`Launch App.bat`**, or **`start.bat`** in `D:\app` (`http://localhost:3000`).

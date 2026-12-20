@@ -1,10 +1,10 @@
 @echo off
 setlocal
 cd /d "%~dp0"
-title AstroRoll - Multi-Theme Attendance Suite
+title ROOL CALL - Multi-Theme Attendance Suite
 
 echo ========================================================
-echo      AstroRoll - Multi-Theme Attendance Suite
+echo      ROOL CALL - Multi-Theme Attendance Suite
 echo   Themes: Galaxy ^| Modern Studio ^| Cosmic Pop ^| Supernova
 echo ========================================================
 echo.
@@ -19,7 +19,7 @@ echo.
 where node >nul 2>&1
 if %ERRORLEVEL% NEQ 0 (
     echo [ERROR] Node.js is not found on your system!
-    echo Please install Node.js from https://nodejs.org/ to run AstroRoll.
+    echo Please install Node.js from https://nodejs.org/ to run ROOL CALL.
     echo.
     pause
     exit /b 1
@@ -38,7 +38,7 @@ if errorlevel 5 (
 )
 
 echo.
-echo Starting AstroRoll server (%OPEN_PATH%)...
+echo Starting ROOL CALL server (%OPEN_PATH%)...
 echo The app will automatically open in your default browser.
 echo.
 echo (Keep this window open while using the app)

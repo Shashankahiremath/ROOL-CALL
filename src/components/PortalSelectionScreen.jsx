@@ -169,7 +169,7 @@ export default function PortalSelectionScreen({
               ? 'bg-gradient-to-r from-pink-600 via-purple-600 to-cyan-600'
               : 'bg-gradient-to-r from-cyan-400 via-indigo-300 to-purple-300'
           }`}>
-            AstroRoll
+            ROOL CALL
           </span>
         </h1>
 

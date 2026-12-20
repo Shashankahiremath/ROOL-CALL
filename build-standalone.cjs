@@ -43,7 +43,7 @@ function generateStandaloneHtml(title, defaultTheme = '') {
     <link rel="apple-touch-icon" href="./app-icon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>${title}</title>
-    <meta name="description" content="AstroRoll - College Attendance Shortage &amp; Bunk Intelligence System with Galaxy, Modern Studio, Cosmic Pop &amp; Supernova Themes." />
+    <meta name="description" content="ROOL CALL - College Attendance Shortage &amp; Bunk Intelligence System with Galaxy, Modern Studio, Cosmic Pop &amp; Supernova Themes." />
     <!-- Google Font Plus Jakarta Sans -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -78,8 +78,8 @@ const hybridIndexHtml = `<!doctype html>
     <link rel="icon" type="image/svg+xml" href="${faviconDataUri}" />
     <link rel="apple-touch-icon" href="./app-icon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>AstroRoll - Multi-Theme Attendance Suite</title>
-    <meta name="description" content="AstroRoll - College Attendance Shortage &amp; Bunk Intelligence System with Galaxy, Modern Studio, Cosmic Pop &amp; Supernova Themes." />
+    <title>ROOL CALL - Multi-Theme Attendance Suite</title>
+    <meta name="description" content="ROOL CALL - College Attendance Shortage &amp; Bunk Intelligence System with Galaxy, Modern Studio, Cosmic Pop &amp; Supernova Themes." />
     <!-- Google Font Plus Jakarta Sans -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -121,27 +121,27 @@ if (!fs.existsSync(designsDir)) fs.mkdirSync(designsDir);
 if (!fs.existsSync(galaxyDesignDir)) fs.mkdirSync(galaxyDesignDir);
 if (!fs.existsSync(modernDesignDir)) fs.mkdirSync(modernDesignDir);
 
-// 1. Create AstroRoll.html in root folder (Master multi-theme app with instant 1-click switcher)
-const masterHtml = generateStandaloneHtml('AstroRoll - Multi-Theme Attendance Suite');
-fs.writeFileSync(path.join(__dirname, 'AstroRoll.html'), masterHtml, 'utf8');
+// 1. Create ROOL-CALL.html in root folder (Master multi-theme app with instant 1-click switcher)
+const masterHtml = generateStandaloneHtml('ROOL CALL - Multi-Theme Attendance Suite');
+fs.writeFileSync(path.join(__dirname, 'ROOL-CALL.html'), masterHtml, 'utf8');
 
-// 2. Create Saved Old Design: AstroRoll-Galaxy-OldDesign.html
-const galaxyHtml = generateStandaloneHtml('AstroRoll - Galaxy Edition (Old Design)', 'galaxy');
-fs.writeFileSync(path.join(__dirname, 'AstroRoll-Galaxy-OldDesign.html'), galaxyHtml, 'utf8');
+// 2. Create Saved Old Design: ROOL-CALL-Galaxy-OldDesign.html
+const galaxyHtml = generateStandaloneHtml('ROOL CALL - Galaxy Edition (Old Design)', 'galaxy');
+fs.writeFileSync(path.join(__dirname, 'ROOL-CALL-Galaxy-OldDesign.html'), galaxyHtml, 'utf8');
 fs.writeFileSync(path.join(galaxyDesignDir, 'AstroRoll-Galaxy.html'), galaxyHtml, 'utf8');
 
-// 3. Create Saved Modern Studio Design: AstroRoll-Modern-NewDesign.html
-const modernHtml = generateStandaloneHtml('AstroRoll Studio - Modern Clean Design', 'modern');
-fs.writeFileSync(path.join(__dirname, 'AstroRoll-Modern-NewDesign.html'), modernHtml, 'utf8');
+// 3. Create Saved Modern Studio Design: ROOL-CALL-Modern-NewDesign.html
+const modernHtml = generateStandaloneHtml('ROOL CALL Studio - Modern Clean Design', 'modern');
+fs.writeFileSync(path.join(__dirname, 'ROOL-CALL-Modern-NewDesign.html'), modernHtml, 'utf8');
 fs.writeFileSync(path.join(modernDesignDir, 'AstroRoll-Modern.html'), modernHtml, 'utf8');
 
-// 4. Create Saved Cosmic Pop Design: AstroRoll-CosmicPop.html
-const cosmicPopHtml = generateStandaloneHtml('AstroRoll - Cosmic Pop (Neo-Galaxy Brutal)', 'cosmic-pop');
-fs.writeFileSync(path.join(__dirname, 'AstroRoll-CosmicPop.html'), cosmicPopHtml, 'utf8');
+// 4. Create Saved Cosmic Pop Design: ROOL-CALL-CosmicPop.html
+const cosmicPopHtml = generateStandaloneHtml('ROOL CALL - Cosmic Pop (Neo-Galaxy Brutal)', 'cosmic-pop');
+fs.writeFileSync(path.join(__dirname, 'ROOL-CALL-CosmicPop.html'), cosmicPopHtml, 'utf8');
 
-// 5. Create Saved Supernova Pastel Design: AstroRoll-SupernovaPastel.html
-const supernovaHtml = generateStandaloneHtml('AstroRoll - Supernova Pastel (Pink Nebula Brutal)', 'supernova');
-fs.writeFileSync(path.join(__dirname, 'AstroRoll-SupernovaPastel.html'), supernovaHtml, 'utf8');
+// 5. Create Saved Supernova Pastel Design: ROOL-CALL-SupernovaPastel.html
+const supernovaHtml = generateStandaloneHtml('ROOL CALL - Supernova Pastel (Pink Nebula Brutal)', 'supernova');
+fs.writeFileSync(path.join(__dirname, 'ROOL-CALL-SupernovaPastel.html'), supernovaHtml, 'utf8');
 
 // 6. Update root index.html so opening index.html directly via file:/// or Vite works immediately!
 fs.writeFileSync(path.join(__dirname, 'index.html'), hybridIndexHtml, 'utf8');
@@ -150,9 +150,9 @@ fs.writeFileSync(path.join(__dirname, 'index.html'), hybridIndexHtml, 'utf8');
 fs.writeFileSync(path.join(__dirname, 'dist', 'index.html'), masterHtml, 'utf8');
 
 console.log('Successfully generated:');
-console.log('  1. AstroRoll.html (Master app with real-time 1-click theme switcher)');
-console.log('  2. AstroRoll-Galaxy-OldDesign.html (Saved Galaxy design)');
-console.log('  3. AstroRoll-Modern-NewDesign.html (Saved Modern Studio design)');
-console.log('  4. AstroRoll-CosmicPop.html (Saved Cosmic Pop Neo-Galaxy design)');
-console.log('  5. AstroRoll-SupernovaPastel.html (Saved Supernova Pastel design)');
+console.log('  1. ROOL-CALL.html (Master app with real-time 1-click theme switcher)');
+console.log('  2. ROOL-CALL-Galaxy-OldDesign.html (Saved Galaxy design)');
+console.log('  3. ROOL-CALL-Modern-NewDesign.html (Saved Modern Studio design)');
+console.log('  4. ROOL-CALL-CosmicPop.html (Saved Cosmic Pop Neo-Galaxy design)');
+console.log('  5. ROOL-CALL-SupernovaPastel.html (Saved Supernova Pastel design)');
 console.log('  6. index.html (Hybrid Vite & offline runner)');

@@ -687,7 +687,7 @@ export default function App() {
           date: new Date().toISOString(),
           status: isPresent ? 'accepted' : 'rejected',
           subject: `Daily Attendance: ${targetClass.name} (${targetClass.code}) on ${date}`,
-          message: `Dear ${settings.studentName || 'Student'},\n\nYour course faculty conducted daily roll call for ${targetClass.name} on ${date}.\n\nLecture Topic: "${topic || 'Daily Lecture Session'}"\nYour Attendance Status: ${isPresent ? 'PRESENT (✅)' : 'ABSENT (❌)'}\n\nYour attendance metrics and safe bunk calculations in AstroRoll have been updated accordingly.`
+          message: `Dear ${settings.studentName || 'Student'},\n\nYour course faculty conducted daily roll call for ${targetClass.name} on ${date}.\n\nLecture Topic: "${topic || 'Daily Lecture Session'}"\nYour Attendance Status: ${isPresent ? 'PRESENT (✅)' : 'ABSENT (❌)'}\n\nYour attendance metrics and safe bunk calculations in ROOL CALL have been updated accordingly.`
         };
 
         setNotifications(prev => [facultyEmail, ...prev]);
@@ -1960,10 +1960,10 @@ export default function App() {
           }`}>
             <p>
               {designTheme === 'supernova'
-                ? 'AstroRoll • Supernova Pastel Edition'
+                ? 'ROOL CALL • Supernova Pastel Edition'
                 : designTheme === 'cosmic-pop'
-                  ? 'AstroRoll • Cosmic Pop (Neo-Galaxy)'
-                  : 'AstroRoll • Galaxy Edition'} • VTU Belagavi IT/ISE Attendance & Condonation System
+                  ? 'ROOL CALL • Cosmic Pop (Neo-Galaxy)'
+                  : 'ROOL CALL • Galaxy Edition'} • VTU Belagavi IT/ISE Attendance & Condonation System
             </p>
           </footer>
         </>
