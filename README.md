@@ -1,4 +1,4 @@
-# AstroRoll 🌌⚡💥🌸 (Multi-Theme Attendance Suite)
+# ROOL CALL 🌌⚡💥🌸 (Multi-Theme Attendance Suite)
 ### College Attendance Shortage & Bunk Intelligence System
 
 A modern, responsive, offline-first web application with dedicated portals for **Students** and **Teachers**, featuring **four fully switchable visual themes**:
